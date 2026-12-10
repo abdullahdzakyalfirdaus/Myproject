@@ -1,3 +1,3 @@
 #Myproject_Abdullahdzaky
-repository dari PC locall
+repo dari PC lokal
 belajar reset dan revert
